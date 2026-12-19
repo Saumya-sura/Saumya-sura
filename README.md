@@ -1,4 +1,10 @@
-# Hi, I'm Saumya Sura 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=180&section=header&text=Saumya%20Sura&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Developer%20%7C%20Cloud%20/%20DevOps%20%7C%20Springer%20Co-Author&descAlignY=58&descSize=16" width="100%" alt="Saumya Sura Header" />
+
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=3x+Software+Engineering+Intern+(Flutter+%26+Cloud);Springer+Research+Co-Author+(FICTA+2025);Shipping+offline-first+Flutter+apps+%26+GCP+%2F+CI-CD+pipelines" alt="Typing SVG" />
+  </p>
+</div>
 
 I'm a Computer Engineering student at **MPSTME (NMIMS), Mumbai** and a 3× Software Engineering Intern across Flutter and Cloud/DevOps (Viscosity India, Sayge Tech, Brown Bird Ventures). I build offline-first mobile apps, Supabase/Node.js backends, and automated CI/CD & cloud infrastructure.
 
