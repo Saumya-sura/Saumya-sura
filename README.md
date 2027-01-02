@@ -45,14 +45,14 @@ Springer research co-author (**FICTA 2025**) focused on cloud-native systems and
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Saumya-sura&show_icons=true&hide_rank=true&theme=vision-friendly-dark&hide_border=true&bg_color=0D1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Saumya-sura&show_icons=true&hide_rank=true&hide_border=true&title_color=D97706&icon_color=D97706" />
-    <img height="150" src="https://github-readme-stats.vercel.app/api?username=Saumya-sura&show_icons=true&hide_rank=true&theme=vision-friendly-dark&hide_border=true&bg_color=0D1117" alt="Saumya Sura's GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Saumya-sura&show_icons=true&hide_rank=true&theme=vision-friendly-dark&hide_border=true&bg_color=0D1117" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Saumya-sura&show_icons=true&hide_rank=true&hide_border=true&title_color=D97706&icon_color=D97706" />
+    <img height="150" src="https://github-readme-stats-fast.vercel.app/api?username=Saumya-sura&show_icons=true&hide_rank=true&theme=vision-friendly-dark&hide_border=true&bg_color=0D1117" alt="Saumya Sura's GitHub Stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Saumya-sura&layout=compact&hide=cmake&theme=vision-friendly-dark&hide_border=true&bg_color=0D1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Saumya-sura&layout=compact&hide=cmake&hide_border=true&title_color=D97706" />
-    <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saumya-sura&layout=compact&hide=cmake&hide_border=true&title_color=D97706" alt="Most Used Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Saumya-sura&layout=compact&hide=cmake&theme=vision-friendly-dark&hide_border=true&bg_color=0D1117" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Saumya-sura&layout=compact&hide=cmake&hide_border=true&title_color=D97706" />
+    <img height="150" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Saumya-sura&layout=compact&hide=cmake&hide_border=true&title_color=D97706" alt="Most Used Languages" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Saumya-sura&theme=vision-friendly-dark&hide_border=true&background=0D1117" />
